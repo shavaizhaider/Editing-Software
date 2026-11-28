@@ -1,0 +1,8 @@
+# Verified working together on Python 3.11 / Windows 11 (CPU build of
+# torch). For a GPU build, install torch/torchvision separately following
+# https://pytorch.org/get-started/locally/ before installing the rest.
+pillow>=10.0
+numpy>=1.26
+torch>=2.2
+torchvision>=0.17
+PyQt5>=5.15
